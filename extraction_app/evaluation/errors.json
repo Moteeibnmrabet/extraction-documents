@@ -1,0 +1,112 @@
+[
+  {
+    "file": "recus/sroie_X00016469612.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "total",
+    "attendu": "9.00",
+    "obtenu_type_reel": "9.60",
+    "obtenu_bout_en_bout": "9.60",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005200938.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "total",
+    "attendu": "112.45",
+    "obtenu_type_reel": "114.46",
+    "obtenu_bout_en_bout": "114.46",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005361898.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "company",
+    "attendu": "TEO HENG STATIONERY & BOOKS",
+    "obtenu_type_reel": "SELANGOR DARUL EHSAN",
+    "obtenu_bout_en_bout": "SELANGOR DARUL EHSAN",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005361946.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "company",
+    "attendu": "MR. D.I.Y. (M) SDN BHD",
+    "obtenu_type_reel": "MR: DT: Ve SON BHD",
+    "obtenu_bout_en_bout": "MR: DT: Ve SON BHD",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005361946.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "total",
+    "attendu": "37.10",
+    "obtenu_type_reel": "50.00",
+    "obtenu_bout_en_bout": "50.00",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005433494.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "company",
+    "attendu": "AEON CO. (M) BHD",
+    "obtenu_type_reel": ". SRO FLR, SEON TAMAN MALURE SE |",
+    "obtenu_bout_en_bout": ". SRO FLR, SEON TAMAN MALURE SE |",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005433494.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "date",
+    "attendu": "2018-03-06",
+    "obtenu_type_reel": "2003-06-25",
+    "obtenu_bout_en_bout": "2003-06-25",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005433494.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "total",
+    "attendu": "75.00",
+    "obtenu_type_reel": "4.25",
+    "obtenu_bout_en_bout": "4.25",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005441398.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "company",
+    "attendu": "OWNER BY CASTLE BLUE S/B",
+    "obtenu_type_reel": "BREWERY TAF",
+    "obtenu_bout_en_bout": "BREWERY TAF",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  },
+  {
+    "file": "recus/sroie_X51005441398.jpg",
+    "type_reel": "recu",
+    "type_predit": "recu",
+    "field": "total",
+    "attendu": "189.75",
+    "obtenu_type_reel": "199.78",
+    "obtenu_bout_en_bout": "199.78",
+    "correct_type_reel": false,
+    "correct_bout_en_bout": false
+  }
+]

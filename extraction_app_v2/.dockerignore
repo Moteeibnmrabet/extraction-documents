@@ -1,0 +1,11 @@
+dataset
+evaluation
+mlflow-data
+venv
+.venv
+.git
+.dvc
+data
+**/__pycache__
+*.log
+*.whl

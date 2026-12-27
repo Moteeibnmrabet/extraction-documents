@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+data/
+venv/
+.pytest_cache/
+dataset/_cache_texts.json
+
+# Environnements et dependances locales
+.venv/
+*.whl
+
+# Python et outils
+*.py[cod]
+.coverage
+htmlcov/
+
+# MLflow et fichiers temporaires
+mlruns/
+*.log
+.DS_Store
+
+# Cache OCR
+dataset/_cache_texts.json
+/dataset
+application.log

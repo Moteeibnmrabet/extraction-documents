@@ -1,0 +1,136 @@
+{
+  "n_train": 106,
+  "n_eval": 46,
+  "split": "test",
+  "classification": {
+    "accuracy": 1.0,
+    "accuracy_regles_seules": 0.9565,
+    "par_classe": {
+      "facture": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "recu": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "contrat": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "autre": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      }
+    },
+    "matrice_confusion": {
+      "labels": [
+        "facture",
+        "recu",
+        "contrat",
+        "autre"
+      ],
+      "valeurs": [
+        [
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "extraction_type_reel_connu": {
+    "accuracy_globale": 0.9592,
+    "champs_evalues": 245,
+    "par_champ": {
+      "autre.date": 1.0,
+      "autre.email": 1.0,
+      "autre.objet": 1.0,
+      "contrat.date_signature": 1.0,
+      "contrat.duree": 1.0,
+      "contrat.montant": 1.0,
+      "contrat.partie_1": 1.0,
+      "contrat.partie_2": 1.0,
+      "contrat.type_contrat": 1.0,
+      "facture.client": 1.0,
+      "facture.date_echeance": 1.0,
+      "facture.date_emission": 1.0,
+      "facture.devise": 1.0,
+      "facture.fournisseur": 1.0,
+      "facture.numero_facture": 1.0,
+      "facture.taux_tva": 1.0,
+      "facture.total_ht": 1.0,
+      "facture.total_ttc": 1.0,
+      "facture.tva": 1.0,
+      "recu.company": 0.7778,
+      "recu.date": 0.9444,
+      "recu.total": 0.6667
+    },
+    "par_format": {
+      "native_pdf": 1.0,
+      "photo_reelle": 0.6667,
+      "scan_image": 1.0,
+      "scan_pdf": 1.0
+    }
+  },
+  "pipeline_bout_en_bout": {
+    "accuracy_champs": 0.9592,
+    "champs_evalues": 245,
+    "documents_completement_corrects": 40,
+    "taux_documents_completement_corrects": 0.8696,
+    "par_champ": {
+      "autre.date": 1.0,
+      "autre.email": 1.0,
+      "autre.objet": 1.0,
+      "contrat.date_signature": 1.0,
+      "contrat.duree": 1.0,
+      "contrat.montant": 1.0,
+      "contrat.partie_1": 1.0,
+      "contrat.partie_2": 1.0,
+      "contrat.type_contrat": 1.0,
+      "facture.client": 1.0,
+      "facture.date_echeance": 1.0,
+      "facture.date_emission": 1.0,
+      "facture.devise": 1.0,
+      "facture.fournisseur": 1.0,
+      "facture.numero_facture": 1.0,
+      "facture.taux_tva": 1.0,
+      "facture.total_ht": 1.0,
+      "facture.total_ttc": 1.0,
+      "facture.tva": 1.0,
+      "recu.company": 0.7778,
+      "recu.date": 0.9444,
+      "recu.total": 0.6667
+    },
+    "par_format": {
+      "native_pdf": 1.0,
+      "photo_reelle": 0.6667,
+      "scan_image": 1.0,
+      "scan_pdf": 1.0
+    }
+  },
+  "ocr_confiance_moyenne": 89.1
+}
